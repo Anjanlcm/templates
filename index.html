@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pushpa Bhumi: website templates</title>
+<link rel="icon" href="logoa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wdth,wght@75..125,300..700&family=Gotu&family=Mukta:wght@400;500&family=Tiro+Devanagari+Hindi&family=Hind:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#031d16;color:#f4efe2;font:400 17px/1.55 "Anek Devanagari",system-ui,sans-serif}
+header{display:flex;align-items:center;gap:clamp(18px,3vw,44px);padding:18px clamp(20px,3.4vw,52px)}
+header img{height:72px;width:auto}
+h1{font-weight:500;font-stretch:90%;font-size:clamp(26px,2.9vw,44px);line-height:1.05;letter-spacing:-.018em}
+header p{margin-left:auto;max-width:34ch;text-align:right;color:#b4c7ba}
+
+main{flex:1;display:flex;gap:10px;padding:0 10px 10px}
+.site{position:relative;flex:1 1 0;min-width:0;min-height:600px;display:flex;flex-direction:column;overflow:hidden;border-radius:18px;text-decoration:none;color:var(--ink);background:var(--bg);isolation:isolate;transition:flex-grow .7s cubic-bezier(.2,.7,.1,1)}
+.copy{padding:clamp(24px,2.8vw,44px) clamp(22px,2.8vw,44px) 0;position:relative;z-index:1}
+h2{font-family:var(--head);font-weight:var(--hw,400);font-size:clamp(36px,3.8vw,62px);line-height:1.08;letter-spacing:-.025em}
+.copy p{margin:12px 0 24px;max-width:36ch;min-height:4.65em;font-family:var(--text)}
+.open{display:inline-flex;align-items:center;min-height:52px;padding:2px 28px 0;font:500 17px/1 var(--text);border-radius:var(--br);background:var(--btn);color:var(--btn-ink);transition:filter .25s}
+.art{flex:1;position:relative;min-height:280px;margin-top:12px}
+.art img{position:absolute;inset:0;width:100%;height:100%;transition:scale 1.2s cubic-bezier(.2,.7,.1,1)}
+
+.himal{--bg:#deecec;--ink:#0b2b20;--head:"Anek Devanagari",sans-serif;--hw:600;--text:"Anek Devanagari",sans-serif;--btn:#06392a;--btn-ink:#fff;--br:99px}
+.himal .art img{object-fit:cover;object-position:46% 100%;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+
+.naksha{--bg:#fff;--ink:#0d2a20;--head:Gotu,sans-serif;--text:Mukta,sans-serif;--btn:#06452f;--btn-ink:#fff;--br:3px}
+.naksha .art img{object-fit:contain;object-position:50% 70%}
+
+.saanjh{--bg:#073024;--ink:#f4efe2;--head:"Tiro Devanagari Hindi",Georgia,serif;--text:Hind,sans-serif;--btn:#e2a94a;--btn-ink:#231703;--br:0}
+.saanjh .art{margin:12px clamp(22px,3vw,48px) clamp(22px,3vw,48px)}
+.saanjh .art img{object-fit:contain;object-position:50% 100%}
+
+.site:focus-visible{outline:3px solid #e2a94a;outline-offset:-3px}
+.site:hover .open,.site:focus-visible .open{filter:brightness(1.18)}
+.site:hover .art img,.site:focus-visible .art img{scale:1.03}
+
+@media(min-width:901px){
+  .site:hover,.site:focus-visible{flex-grow:1.55}
+}
+@media(max-width:900px){
+  header{flex-wrap:wrap;row-gap:8px}
+  header img{height:56px}
+  header p{margin:0;text-align:left;width:100%}
+  main{flex-direction:column}
+  .site{flex:none;height:620px;min-height:0}
+  .copy p{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <img src="logoa.png" alt="Logo" width="281" height="327">
+  <h1>Pushpa Bhumi website templates</h1>
+  <p>Three designs for the same company. Choose one to open the full website.</p>
+</header>
+<main>
+  <a class="site himal" href="1-himal-sunrise/index.html">
+    <div class="copy">
+      <h2>Himal Sunrise</h2>
+      <p>Layered mountains behind a modern house, with a plot map you can tap.</p>
+      <span class="open">Open Himal</span>
+    </div>
+    <div class="art"><img src="previews/himal.jpg" alt=""></div>
+  </a>
+  <a class="site naksha" href="2-naksha-house-builds/index.html">
+    <div class="copy">
+      <h2>Naksha</h2>
+      <p>A clean white page where the house builds itself as you scroll, with a cost estimator.</p>
+      <span class="open">Open Naksha</span>
+    </div>
+    <div class="art"><img src="previews/naksha.jpg" alt=""></div>
+  </a>
+  <a class="site saanjh" href="3-saanjh-evening/index.html">
+    <div class="copy">
+      <h2>Saanjh Evening</h2>
+      <p>A deep green evening page that moves through a window into a lit villa.</p>
+      <span class="open">Open Saanjh</span>
+    </div>
+    <div class="art"><img src="previews/saanjh.jpg" alt=""></div>
+  </a>
+</main>
+</body>
+</html>
